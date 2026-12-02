@@ -1,0 +1,25 @@
+# Gulf Cut UAE
+
+> Gulf Cut is a concrete cutting, core drilling and controlled demolition company based in Al Quoz, Dubai, serving Dubai, Abu Dhabi, Sharjah and the rest of the UAE. Phone +971 50 596 2816, info@gulfcut.ae.
+
+## Services
+- [Concrete cutting services](https://gulfcut.ae/concrete-cutting-services-uae): wall, floor and wire saw cutting for openings and structural changes
+- [Core cutting services](https://gulfcut.ae/core-cutting-services-uae): diamond core drilling through slabs, walls and beams
+- [Wall saw cutting](https://gulfcut.ae/wall-saw-cutting): doors, windows and lift openings
+- [Floor saw cutting](https://gulfcut.ae/floor-saw-cutting): joints and trenches in slabs
+- [Wire saw cutting](https://gulfcut.ae/wire-saw-cutting): thick or heavily reinforced concrete
+- [Concrete demolition](https://gulfcut.ae/concrete-demolition-services-uae): slabs, walls, beams and staircases
+- [GPR concrete scanning](https://gulfcut.ae/concrete-scanning): locate rebar, conduits and post-tension cables before cutting
+- [Slab 3D scanning](https://gulfcut.ae/concrete-slab-3d-scanning): map rebar and services in a slab before cutting
+
+## Company
+- [About Gulf Cut](https://gulfcut.ae/about-us)
+- [All services](https://gulfcut.ae/our-services)
+- [Projects](https://gulfcut.ae/projects)
+- [Contact](https://gulfcut.ae/contact-us)
+
+## Guides
+- [Blog](https://gulfcut.ae/blog): guides on concrete cutting, core drilling, scanning and demolition in the UAE
+
+## Optional
+- [Sitemap](https://gulfcut.ae/sitemap.xml)

@@ -38,7 +38,14 @@ class RedirectTrailingSlash
             $target = $base.$request->getBaseUrl().($clean === '/' ? '/' : $clean);
             $query = $request->getQueryString();
 
-            return redirect()->away($query ? $target.'?'.$query : $target, 301);
+            $redirect = redirect()->away($query ? $target.'?'.$query : $target, 301);
+
+            // Redirects skip SecurityHeaders, so send HSTS here too (www -> bare domain over https).
+            if ($request->secure() && app()->isProduction()) {
+                $redirect->headers->set('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
+            }
+
+            return $redirect;
         }
 
         return $next($request);

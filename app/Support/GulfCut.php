@@ -16,7 +16,8 @@ class GulfCut
 
     public const VISIT = 'Dubai, Sharjah, Ajman, Abu Dhabi, United Arab Emirates';
 
-    public const WHATSAPP = 'https://wa.me/971505962816';
+    // api.whatsapp.com instead of wa.me: wa.me answers crawlers (Semrush) with HTTP 429, which shows up as a broken link.
+    public const WHATSAPP = 'https://api.whatsapp.com/send?phone=971505962816';
 
     public const LOGO_FILE = 'cropped-logogulf-removebg-preview.png';
 
@@ -544,7 +545,7 @@ class GulfCut
         return ['sameAs' => $links];
     }
 
-    /** @return array<string, string> */
+    /** @return array<string, mixed> */
     private static function provider(): array
     {
         return [
@@ -553,6 +554,20 @@ class GulfCut
             'name' => 'Gulf Cut UAE',
             'url' => self::SITE.'/',
             'telephone' => self::PHONE_TEL,
+            'image' => self::absoluteImage(self::OG_IMAGE),
+            'address' => self::postalAddress(),
+        ];
+    }
+
+    /** @return array<string, string> */
+    private static function postalAddress(): array
+    {
+        return [
+            '@type' => 'PostalAddress',
+            'streetAddress' => 'Al Qouz Fourth',
+            'addressLocality' => 'Al Quoz',
+            'addressRegion' => 'Dubai',
+            'addressCountry' => 'AE',
         ];
     }
 
