@@ -24,7 +24,7 @@
             <p class="eyebrow">Cutting · Core drilling · Scanning · Demolition</p>
             <h1>Professional Concrete Cutting Services in Dubai UAE</h1>
             <h2>Precision Concrete Cutting &amp; Core Drilling Experts Across the UAE</h2>
-            <p class="hero-lead">{!! $g::link('Gulf Cut is a trusted provider of professional concrete cutting services in the UAE, delivering safe, accurate, and efficient solutions for residential, commercial, and industrial projects. Using advanced diamond cutting technology and modern equipment, we specialize in concrete cutting, core drilling, wall sawing, slab cutting, wire sawing, concrete demolition, and structural modifications.') !!}</p>
+            <p class="hero-lead">{!! $g::link('Gulf Cut cuts concrete across the UAE. We work on homes, offices and factories. Our crew uses diamond saws and core drills. We do concrete cutting, core drilling, wall sawing, slab cutting, wire sawing and demolition.') !!}</p>
             <div class="btn-row">
                 <a class="btn" href="{{ route('contact') }}">Get Free Quote</a>
                 <a class="btn btn-ghost" href="tel:{{ $g::PHONE_TEL }}" data-track="call">Call Us {{ $g::PHONE_DISPLAY }}</a>
@@ -65,11 +65,11 @@
         <div data-animate>
             <p class="eyebrow">Gulf Cut UAE</p>
             <h2>Concrete Cutting &amp; Demolition Crew Based in Al Quoz, Dubai</h2>
-            <p class="lead">{!! $g::link('Gulf Cut has built a reputation for delivering high-quality concrete cutting and demolition services throughout the UAE. Our experienced technicians combine industry expertise with advanced machinery to provide safe, efficient, and cost-effective solutions for projects of every size.') !!}</p>
-            <p>{!! $g::link('Whether you need precise openings for HVAC systems, plumbing, electrical installations, or controlled demolition for renovation projects, our experienced team ensures every job is completed with accuracy, safety, and minimal disruption. We proudly serve clients across Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah, Umm Al Quwain, and other locations throughout the UAE.') !!}</p>
-            <p>{!! $g::link('From residential villas and commercial buildings to industrial facilities and infrastructure projects, we handle every job with professionalism and attention to detail. Our services are designed to meet the highest safety standards while ensuring precision and minimal impact on surrounding structures.') !!}</p>
-            <p>{!! $g::link('Using modern diamond cutting equipment, wall saws, wire saws, floor saws, and core drilling machines, we can safely cut reinforced concrete, slabs, walls, beams, columns, and other structural elements. Whether your project involves new construction, renovation, expansion, or selective demolition, Gulf Cut delivers reliable solutions tailored to your requirements.') !!}</p>
-            <p>{!! $g::link('Our commitment to quality workmanship, timely project completion, and customer satisfaction has made us a preferred choice for contractors, builders, engineers, facility managers, and property owners across the UAE.') !!}</p>
+            <p class="lead">{!! $g::link('Gulf Cut cuts and removes concrete across the UAE. Our technicians know the work and use modern machines. Jobs stay safe, quick and fairly priced, whatever the size.') !!}</p>
+            <p>{!! $g::link('Need openings for HVAC, plumbing or electrical work? Planning a controlled demolition for a renovation? We cut accurately and keep disruption low. We serve Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah, Umm Al Quwain and Al Ain.') !!}</p>
+            <p>{!! $g::link('We work on villas, commercial buildings, factories and infrastructure. Every job follows strict safety rules. We cut with care, so the structure around the cut stays sound.') !!}</p>
+            <p>{!! $g::link('Our wall saws, wire saws, floor saws and core drills cut reinforced concrete safely. That includes slabs, walls, beams and columns. We handle new builds, renovations, extensions and selective demolition.') !!}</p>
+            <p>{!! $g::link('We do good work and finish on time. That is why contractors, builders, engineers, facility managers and property owners call us again.') !!}</p>
             <div class="btn-row">
                 <a class="btn" href="{{ route('about') }}">About Gulf Cut</a>
                 <a class="btn btn-line" href="tel:{{ $g::PHONE_TEL }}" data-track="call">Call Us {{ $g::PHONE_DISPLAY }}</a>
@@ -118,12 +118,12 @@
         </div>
         <div class="why-grid">
             @foreach ([
-                ['crew', 'Experienced Professionals', 'Our skilled technicians have extensive experience handling concrete cutting, core drilling, and demolition projects across the UAE.'],
-                ['blade', 'Advanced Equipment', 'We use the latest diamond cutting technology, wall saws, wire saws, floor saws, and core drilling machines to ensure precise and efficient results.'],
+                ['crew', 'Experienced Professionals', 'Our technicians have years of experience in cutting, coring and demolition across the UAE.'],
+                ['blade', 'Advanced Equipment', 'We use modern diamond saws and core drills. The results are precise and quick.'],
                 ['shield', 'Safety First', 'Every project is completed following strict health and safety standards to protect workers, clients, and surrounding structures.'],
-                ['clock', 'Fast Project Completion', 'Our efficient planning and experienced workforce help complete projects on time without compromising quality.'],
-                ['tag', 'Affordable Pricing', 'We provide competitive pricing while maintaining the highest standards of workmanship and customer service.'],
-                ['drop', 'Clean & Accurate Work', 'Our cutting methods produce smooth finishes with reduced vibration, minimal dust, and less noise compared to traditional demolition methods.'],
+                ['clock', 'Fast Project Completion', 'Good planning and a skilled crew get the job done on time, without cutting corners.'],
+                ['tag', 'Affordable Pricing', 'Our prices are fair. The workmanship and service stay high.'],
+                ['drop', 'Clean & Accurate Work', 'Our cutting leaves smooth edges. It makes less vibration, dust and noise than breaking concrete by hand.'],
             ] as $point)
                 <article class="why-card" data-animate style="--delay: {{ ($loop->index % 3) * 70 }}ms">
                     <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true">{!! $icons[$point[0]] !!}</svg></span>
@@ -144,11 +144,11 @@
         </div>
         <ol class="timeline">
             @foreach ([
-                ['Free Consultation', 'We discuss your project requirements and provide expert recommendations based on your construction or demolition needs.'],
-                ['Site Inspection', 'Our team visits the site to evaluate the concrete structure, identify challenges, and determine the safest cutting or drilling method.'],
-                ['Planning & Safety Assessment', 'Before work begins, we prepare a detailed execution plan, ensuring all safety measures and structural considerations are in place.'],
-                ['Professional Execution', 'Using advanced diamond cutting equipment and modern techniques, our experienced technicians carry out the work efficiently and accurately.'],
-                ['Final Inspection & Site Cleanup', 'Once the project is completed, we inspect the work to ensure quality standards are met and leave the site clean and ready for the next phase.'],
+                ['Free Consultation', 'We talk through your project and recommend the best approach.'],
+                ['Site Inspection', 'We visit the site and check the concrete. We spot the risks and choose the safest method.'],
+                ['Planning & Safety Assessment', 'Before work starts, we write an execution plan. It covers safety and the structure.'],
+                ['Professional Execution', 'Our technicians cut with diamond equipment. The work is quick and accurate.'],
+                ['Final Inspection & Site Cleanup', 'When the job is done, we inspect the work. We leave the site clean and ready for the next phase.'],
             ] as $step)
                 <li data-animate style="--delay: {{ $loop->index * 80 }}ms">
                     <span class="timeline-dot">{{ str_pad((string) $loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
@@ -166,8 +166,8 @@
         <div data-animate>
             <p class="eyebrow">Why It Matters</p>
             <h2>Why Professional Concrete Cutting Services Matter</h2>
-            <p>{!! $g::link('Concrete cutting plays a critical role in modern construction, renovation, and demolition projects. Whether you’re modifying an existing structure or preparing a new development, precision is essential to maintain structural integrity and ensure project safety. Professional concrete cutting allows contractors to create clean openings, remove damaged sections, and make structural changes without causing unnecessary damage to surrounding areas.') !!}</p>
-            <p>{!! $g::link('At Gulf Cut, we use advanced diamond cutting technology that delivers accurate, vibration-controlled, and low-noise cutting solutions. Unlike traditional demolition methods, our equipment minimizes dust, reduces project downtime, and produces clean finishes that are ready for the next stage of construction. From residential villas to commercial towers and industrial facilities, we provide dependable concrete cutting services tailored to every project.') !!}</p>
+            <p>{!! $g::link('Concrete cutting is part of most building, renovation and demolition work. Precision matters. A bad cut can weaken a structure. A good cut gives clean openings and lets you remove damaged sections. It also lets you change the structure without harming the area around it.') !!}</p>
+            <p>{!! $g::link('Gulf Cut uses diamond cutting equipment. It is accurate, low in vibration and quiet. Compared with breaking concrete by hand, it makes less dust and causes less downtime. The finish is clean and ready for the next trade. We cut for villas, towers and factories.') !!}</p>
             <a class="btn" href="tel:{{ $g::PHONE_TEL }}" data-track="call">Call Us {{ $g::PHONE_DISPLAY }}</a>
         </div>
         <figure data-animate="right">
@@ -181,10 +181,10 @@
         </div>
         <div class="solution-grid">
             @foreach ([
-                ['Diamond Concrete Cutting', 'Diamond cutting is one of the safest and most efficient methods for cutting reinforced concrete. Our high-performance diamond blades provide smooth, accurate cuts with minimal vibration, making them ideal for structural modifications and precision construction work.'],
-                ['Reinforced Concrete Cutting', 'Reinforced concrete requires specialized equipment and experienced technicians. Our team is fully equipped to cut through reinforced slabs, walls, beams, and columns while protecting the surrounding structure.'],
-                ['Structural Modification', 'Need to create a new doorway, enlarge a window opening, or modify a concrete structure? We provide controlled structural cutting services that meet engineering requirements while maintaining safety.'],
-                ['Concrete Removal', 'After cutting is complete, we also provide safe concrete removal and debris clearance, helping keep your site clean and ready for the next construction phase.'],
+                ['Diamond Concrete Cutting', 'Diamond cutting is one of the safest ways to cut reinforced concrete. Our blades give smooth, accurate cuts with little vibration. That suits structural changes and precision work.'],
+                ['Reinforced Concrete Cutting', 'Reinforced concrete needs the right equipment and skilled technicians. We cut through slabs, walls, beams and columns. The structure around the cut stays protected.'],
+                ['Structural Modification', 'Need a new doorway or a bigger window opening? We cut to the engineer's requirements, and we keep the work safe.'],
+                ['Concrete Removal', 'When the cutting is done, we remove the concrete and clear the debris. Your site stays clean for the next phase.'],
             ] as $card)
                 <article class="solution-card" data-animate style="--delay: {{ $loop->index * 70 }}ms">
                     <span class="solution-n">{{ str_pad((string) $loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
@@ -199,8 +199,8 @@
                 <h2>Our Commitment</h2>
             </div>
             <div>
-                <p>{!! $g::link('Safety is at the heart of everything we do. Every project begins with a detailed site assessment and risk evaluation to ensure the safest cutting method is selected. Our trained technicians follow industry best practices and use modern equipment to reduce dust, vibration, and noise while protecting nearby structures.') !!}</p>
-                <p>{!! $g::link('Our commitment to quality means every cut is measured, planned, and executed with precision. We continuously maintain our equipment and invest in the latest technologies to deliver consistent, high-quality workmanship on every project.') !!}</p>
+                <p>{!! $g::link('Safety comes first. Every project starts with a site check and a risk review. We then pick the safest cutting method. Our trained technicians use modern equipment. It keeps dust, vibration and noise low, and protects nearby structures.') !!}</p>
+                <p>{!! $g::link('Every cut is measured and planned before we start. We keep our equipment in good order. We also invest in newer tools, so the quality stays the same from job to job.') !!}</p>
             </div>
         </div>
     </div>
@@ -219,18 +219,18 @@
                     <li>{{ $use }}</li>
                 @endforeach
             </ul>
-            <p>{!! $g::link('No matter the size or complexity of the project, Gulf Cut has the expertise and equipment to deliver precise and reliable results.') !!}</p>
+            <p>{!! $g::link('Small job or complex job, we have the skill and equipment to do it well.') !!}</p>
         </div>
         <div class="duo-card duo-dark" data-animate="right">
             <p class="eyebrow">The Payoff</p>
             <h2>Benefits of Choosing Gulf Cut</h2>
-            <p>{!! $g::link('Choosing Gulf Cut means working with a company that values precision, safety, and customer satisfaction. Here are some of the advantages of partnering with us:') !!}</p>
+            <p>{!! $g::link('Here is what you get when you work with Gulf Cut:') !!}</p>
             <ul class="ticks">
                 @foreach (['Experienced and certified technicians', 'Safe and controlled work methods', 'Accurate cutting with minimal vibration', 'Affordable and transparent pricing', 'Reliable customer support', 'Advanced diamond cutting technology', 'Fast response across the UAE', 'Reduced dust and noise', 'Timely project completion', 'Customized solutions for every project'] as $benefit)
                     <li>{{ $benefit }}</li>
                 @endforeach
             </ul>
-            <p>{!! $g::link('Our goal is to provide high-quality concrete cutting services that help clients complete their projects safely, efficiently, and on schedule.') !!}</p>
+            <p>{!! $g::link('Our goal is simple. We help you finish your project safely and on schedule.') !!}</p>
             <a class="btn" href="{{ route('contact') }}">Get Free Quote</a>
         </div>
     </div>
