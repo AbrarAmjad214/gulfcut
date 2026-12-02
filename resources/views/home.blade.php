@@ -183,7 +183,7 @@
             @foreach ([
                 ['Diamond Concrete Cutting', 'Diamond cutting is one of the safest ways to cut reinforced concrete. Our blades give smooth, accurate cuts with little vibration. That suits structural changes and precision work.'],
                 ['Reinforced Concrete Cutting', 'Reinforced concrete needs the right equipment and skilled technicians. We cut through slabs, walls, beams and columns. The structure around the cut stays protected.'],
-                ['Structural Modification', 'Need a new doorway or a bigger window opening? We cut to the engineer's requirements, and we keep the work safe.'],
+                ['Structural Modification', 'Need a new doorway or a bigger window opening? We cut to the engineer\'s requirements, and we keep the work safe.'],
                 ['Concrete Removal', 'When the cutting is done, we remove the concrete and clear the debris. Your site stays clean for the next phase.'],
             ] as $card)
                 <article class="solution-card" data-animate style="--delay: {{ $loop->index * 70 }}ms">
