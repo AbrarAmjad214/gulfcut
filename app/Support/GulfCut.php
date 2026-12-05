@@ -327,7 +327,7 @@ class GulfCut
         return [
             'title' => $title,
             'services' => $services,
-            'posts' => $pick(Blog::all(), 3),
+            'posts' => $pick(Blog::all(), 4),
             'projects' => $pick(Projects::all(), 3),
         ];
     }

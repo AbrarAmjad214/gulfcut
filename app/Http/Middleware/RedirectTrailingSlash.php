@@ -18,6 +18,7 @@ class RedirectTrailingSlash
     private const LEGACY = [
         '/concrete-demolition' => '/concrete-demolition-services-uae',
         '/core-cutting' => '/core-cutting-services-uae',
+        '/service/core-cutting' => '/core-cutting-services-uae',
     ];
 
     public function handle(Request $request, Closure $next): Response
@@ -28,6 +29,8 @@ class RedirectTrailingSlash
 
         $path = $request->getPathInfo();
         $clean = $path === '/' ? '/' : rtrim($path, '/');
+        // Old /public/... tree: /public and /public/x -> / and /x (also /public/public/x, in one hop).
+        $clean = preg_replace('#^(?:/public)+(?=/|$)#i', '', $clean) ?: '/';
         $clean = self::LEGACY[$clean] ?? $clean;
 
         $wrongHost = strcasecmp($request->getHost(), 'www.gulfcut.ae') === 0;
