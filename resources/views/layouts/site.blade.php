@@ -93,6 +93,6 @@
     @include('partials.footer')
     <a class="float-wa" href="{{ $g::WHATSAPP }}" target="_blank" rel="noopener" aria-label="WhatsApp Gulf Cut" data-track="whatsapp">WA</a>
     <a class="float-call" href="tel:{{ $g::PHONE_TEL }}" aria-label="Call Gulf Cut" data-track="call">Call</a>
-    <script src="{{ asset('js/site.js') }}?v=4" defer></script>
+    <script src="{{ asset('js/site.js') }}?v=5" defer></script>
 </body>
 </html>

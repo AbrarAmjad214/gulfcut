@@ -116,7 +116,7 @@ if (counters.length && 'IntersectionObserver' in window && !reduceMotion) {
 
 // Lead tracking: sends call / WhatsApp / email clicks and form submits to GA4 or GTM when present.
 function track(name, detail) {
-    const payload = { event: 'lead_' + name, link_url: detail };
+    const payload = { event: 'lead_' + String(name).replace(/-/g, '_'), link_url: detail };
     if (typeof window.gtag === 'function') window.gtag('event', payload.event, { link_url: detail });
     else if (Array.isArray(window.dataLayer)) window.dataLayer.push(payload);
 }

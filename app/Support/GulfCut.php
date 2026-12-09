@@ -449,12 +449,12 @@ class GulfCut
     {
         return [
             'home' => 'Gulf Cut cuts, core-drills and removes reinforced concrete across Dubai and the UAE. Wall saws, floor saws, wire saws and demolition from Al Quoz.',
-            'about-us' => 'Gulf Cut is a concrete cutting and demolition company in Al Quoz, Dubai. Wall saws, core drilling and controlled removal for contractors across the UAE.',
-            'our-services' => 'Concrete cutting services across the UAE: wall saw, floor saw, core drilling, wire saw, GPR scanning, slab 3D scanning and controlled demolition by Gulf Cut.',
+            'about-us' => 'Gulf Cut is a concrete cutting and demolition company in Al Quoz, Dubai. Wall saws, core drilling and controlled removal for UAE contractors.',
+            'our-services' => 'Concrete cutting services across the UAE: wall saw, floor saw, core drilling, wire saw, GPR scanning, slab 3D scanning and controlled demolition.',
             'contact-us' => 'Contact Gulf Cut in Al Qouz Fourth, Al Quoz, Dubai for concrete cutting, core drilling and demolition across the UAE. Call +971 50 596 2816.',
             'wall-saw-cutting' => 'Concrete wall saw cutting in Dubai and the UAE for doors, windows, lift openings and structural wall changes. Gulf Cut tracks the cut and leaves a clean edge.',
             'floor-saw-cutting' => 'Floor saw cutting in Dubai and the UAE for warehouse slabs, trenches and joints. Gulf Cut leaves a straight edge and keeps the rest of the floor in use.',
-            'concrete-scanning' => 'GPR concrete scanning in Dubai and the UAE. Gulf Cut locates rebar, conduits, pipes and post-tension cables in the concrete before a saw or a core drill starts.',
+            'concrete-scanning' => 'GPR concrete scanning in Dubai and the UAE. Gulf Cut locates rebar, conduits, pipes and post-tension cables before a saw or core drill starts.',
             'wire-saw-cutting' => 'Wire saw cutting in Dubai and the UAE for thick concrete and beams a track saw cannot reach. Gulf Cut loops the wire and keeps the cut on the line.',
             'concrete-slab-3d-scanning' => '3D scanning of concrete slabs in Dubai and the UAE before cutting or drilling. Gulf Cut maps rebar and services in the slab, then marks the clear lines.',
             'concrete-slab-core-cutting' => 'Concrete slab core cutting in Dubai and the UAE for plumbing, electrical and HVAC. Gulf Cut drills a round opening and leaves the surrounding slab intact.',

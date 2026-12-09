@@ -118,7 +118,7 @@
         </div>
         <div class="why-grid">
             @foreach ([
-                ['crew', 'Experienced Professionals', 'Our technicians have years of experience in cutting, coring and demolition across the UAE.'],
+                ['crew', 'Experienced Professionals', 'Our technicians cut, core and demolish concrete on residential, commercial and industrial sites across the UAE.'],
                 ['blade', 'Advanced Equipment', 'We use modern diamond saws and core drills. The results are precise and quick.'],
                 ['shield', 'Safety First', 'Every project is completed following strict health and safety standards to protect workers, clients, and surrounding structures.'],
                 ['clock', 'Fast Project Completion', 'Good planning and a skilled crew get the job done on time, without cutting corners.'],
@@ -226,7 +226,7 @@
             <h2>Benefits of Choosing Gulf Cut</h2>
             <p>{!! $g::link('Here is what you get when you work with Gulf Cut:') !!}</p>
             <ul class="ticks">
-                @foreach (['Experienced and certified technicians', 'Safe and controlled work methods', 'Accurate cutting with minimal vibration', 'Affordable and transparent pricing', 'Reliable customer support', 'Advanced diamond cutting technology', 'Fast response across the UAE', 'Reduced dust and noise', 'Timely project completion', 'Customized solutions for every project'] as $benefit)
+                @foreach (['Experienced technicians', 'Safe and controlled work methods', 'Accurate cutting with minimal vibration', 'Affordable and transparent pricing', 'Reliable customer support', 'Advanced diamond cutting technology', 'Fast response across the UAE', 'Reduced dust and noise', 'Timely project completion', 'Customized solutions for every project'] as $benefit)
                     <li>{{ $benefit }}</li>
                 @endforeach
             </ul>

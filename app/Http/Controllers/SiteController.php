@@ -123,7 +123,7 @@ class SiteController extends Controller
     {
         return view('blog.index', [
             'title' => 'Concrete Cutting Blog UAE | Gulf Cut',
-            'description' => 'Guides on concrete cutting, core drilling, wall sawing, wire sawing, scanning and demolition in Dubai and the UAE by Gulf Cut.',
+            'description' => 'Guides on concrete cutting, core drilling, wall sawing, wire sawing, scanning and demolition in Dubai and the UAE. Advice from the Gulf Cut crew.',
             'ogImage' => GulfCut::OG_IMAGE,
             'posts' => Blog::all(),
             'schema' => Blog::indexSchema(),
