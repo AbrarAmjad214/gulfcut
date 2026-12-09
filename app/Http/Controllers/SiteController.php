@@ -84,7 +84,7 @@ class SiteController extends Controller
 
     public function contractor(): View
     {
-        $description = 'Concrete cutting and demolition contractor in Dubai and the UAE. Gulf Cut wall-saws reinforced concrete, then removes the cut panels. Call +971 50 596 2816.';
+        $description = 'Concrete cutting and demolition contractor in Dubai and the UAE. Gulf Cut wall-saws reinforced concrete and removes the panels. Call +971 50 596 2816.';
 
         return view('contractor', [
             'title' => 'Concrete Cutting & Demolition Contractor | Gulf Cut',
